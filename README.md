@@ -1,15 +1,36 @@
-
 # DummyJSON API Automation Tests
 
-This repository contains automated API test suites built with Postman for testing authentication and product endpoints on DummyJSON.
+This repository contains an automated API testing project built with Postman to demonstrate end-to-end API testing workflows, environment variable management, and response assertion scripts.
 
-## Included Tests
-- **POST Login API:** Validates JWT access token generation and HTTP 200 status.
-- **GET User Profile:** Asserts profile data fields, response time, and content headers.
-- **GET Products / Single Product:** Validates schema structure and product data availability.
+---
 
-## How to Run
-1. Clone this repository.
-2. Import `API_Testing_Collection.json` into Postman.
-3. Import `MyEnv1.postman_environment.json` as the environment.
-4. Run the collection using Postman Collection Runner or Newman CLI.
+## Key Features & Highlights
+
+* **Auth Handling:** Implemented login workflows to authenticate users and securely access protected API endpoints.
+* **Token Usage:** Automatically extracted JWT access tokens post-login and reused them across subsequent requests via environment variables (`pm.environment.set` / `pm.environment.get`).
+* **Basic Validation:** Wrote automated post-response test scripts verifying status codes (`200 OK`), response times, and content-type headers.
+* **Dynamic Data Extraction:** Extracted dynamic values (e.g., user profiles, product IDs, tokens) from JSON response bodies to pass between chained requests.
+* **Real-World API Security Testing:** Simulated industry-standard patterns for how secured, bearer-token-protected REST APIs are tested in actual production environments.
+
+---
+
+## Included Test Suites
+
+1. **POST /auth/login**
+   * Authenticates user credentials.
+   * Dynamically stores `accessToken` into environment variables.
+2. **GET /auth/me**
+   * Verifies authenticated access using the stored Bearer Token.
+   * Asserts status code 200, response time limit, and user payload fields.
+3. **GET /products**
+   * Validates product listing endpoints and data schema structure.
+4. **GET /products/1**
+   * Validates single product retrieval and response payload integrity.
+
+---
+
+## How to Run This Project
+
+1. **Clone the Repository:**
+   ```bash
+   git clone [https://github.com/YOUR_USERNAME/dummyjson-api-testing.git](https://github.com/YOUR_USERNAME/dummyjson-api-testing.git)
