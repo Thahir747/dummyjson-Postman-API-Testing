@@ -28,9 +28,3 @@ This repository contains an automated API testing project built with Postman to 
    * Validates single product retrieval and response payload integrity.
 
 ---
-
-## How to Run This Project
-
-1. **Clone the Repository:**
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/dummyjson-api-testing.git](https://github.com/YOUR_USERNAME/dummyjson-api-testing.git)
