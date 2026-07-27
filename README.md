@@ -28,3 +28,13 @@ This repository contains an automated API testing project built with Postman to 
    * Validates single product retrieval and response payload integrity.
 
 ---
+
+## Results Screenshots
+
+📸 **[View Test Execution Screenshots](./Result_Screenshots/)**
+
+All test execution screenshots, runner results, and pass/fail assertion proofs are saved in the **[`/Result_Screenshots`](./Result_Screenshots/)** folder.
+
+* Visit the [`/Result_Screenshots`](./Result_Screenshots/) directory to view detailed visual logs of all API test executions.
+
+---
