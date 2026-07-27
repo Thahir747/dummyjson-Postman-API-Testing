@@ -33,7 +33,7 @@ This repository contains an automated API testing project built with Postman to 
 
 📸 **[View Test Execution Screenshots](./Result_Screenshots/)**
 
-All test execution screenshots, runner results, and pass/fail assertion proofs are saved in the **[`/Result_Screenshots`](./Result_Screenshots/)** folder.
+All test execution screenshots and runner results are saved in the **[`/Result_Screenshots`](./Result_Screenshots/)** folder.
 
 * Visit the [`/Result_Screenshots`](./Result_Screenshots/) directory to view detailed visual logs of all API test executions.
 
